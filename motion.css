@@ -1,0 +1,50 @@
+/* dnzFX site v4 motion upgrade: rotating border, marquee, hero stage, tilt, word reveals, nav pill. Loads after style.css. */
+@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+.card::after, .newbox::after, .plan::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; opacity: 0; transition: opacity var(--t-base);
+  background: conic-gradient(from var(--ang), transparent 0 55%, var(--accent) 80%, #fff 90%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: spin-ang 3.2s linear infinite paused; }
+.card:hover::after, .newbox:hover::after, .plan:hover::after { opacity: 1; animation-play-state: running; }
+@keyframes spin-ang { to { --ang: 360deg; } }
+.newbox, .plan { position: relative; overflow: hidden; }
+
+.card { transform: perspective(900px) rotateX(var(--ry, 0deg)) rotateY(var(--rx, 0deg)); }
+.card:hover { transform: perspective(900px) translateY(-5px) rotateX(var(--ry, 0deg)) rotateY(var(--rx, 0deg)); }
+
+/* hero stage: floating screenshot with tilt */
+.stage { margin: 56px auto 0; max-width: 940px; perspective: 1200px; }
+.stage-in { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); transform: rotateX(var(--sx, 6deg)) rotateY(var(--sy2, 0deg)); transition: transform .5s var(--ease-out);
+  box-shadow: 0 50px 110px -40px color-mix(in srgb, var(--accent) 65%, transparent), 0 0 0 1px rgba(255,255,255,.04); animation: bob 7s var(--ease-io) infinite alternate; }
+.stage-in img { width: 100%; height: auto; display: block; }
+.stage-in::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.16) 50%, transparent 65%); transform: translateX(-130%); animation: glint 6s 1.5s var(--ease-io) infinite; }
+@keyframes bob { to { translate: 0 -10px; } } @keyframes glint { 40%, 100% { transform: translateX(130%); } }
+
+/* marquee */
+.marquee { overflow: hidden; padding: 22px 0; border-block: 1px solid var(--line); background: rgba(255,255,255,.02); -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.marquee .track { display: flex; width: max-content; animation: slide 38s linear infinite; }
+.marquee:hover .track { animation-play-state: paused; }
+.marquee .grp { display: flex; flex: none; align-items: center; gap: 40px; padding-right: 40px; }
+.marquee span { display: inline-flex; align-items: center; gap: 40px; white-space: nowrap; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.marquee span::after { content: ""; width: 7px; height: 7px; border-radius: 2px; transform: rotate(45deg); background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* word-by-word headings */
+.js h2.words .wd { display: inline-block; opacity: 0; transform: translateY(.6em); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); transition-delay: calc(var(--k) * 55ms); }
+.js h2.words.in .wd { opacity: 1; transform: none; }
+.js h2.reveal.words { opacity: 1; transform: none; }
+
+/* nav sliding pill */
+.links .pill { position: absolute; top: 0; left: 0; height: 100%; border-radius: 10px; background: var(--surface2); pointer-events: none; opacity: 0; transition: transform var(--t-base) var(--ease-out), width var(--t-base) var(--ease-out), opacity var(--t-fast); }
+.links:hover .pill { opacity: 1; } .links a:hover { background: transparent; }
+
+/* steps: number ring pulse on reveal */
+.steps li.in::before { animation: ring 1.2s var(--ease-out) both; }
+@keyframes ring { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 70%, transparent); } 100% { box-shadow: 0 0 0 16px transparent; } }
+
+/* parallax grid */
+.grid-bg { transform: translate3d(0, calc(var(--scroll, 0) * -.12px), 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .stage-in, .stage-in::after, .marquee .track, .card::after, .newbox::after, .plan::after { animation: none !important; }
+  .stage-in { transform: none; } .card, .card:hover { transform: none; }
+  .js h2.words .wd { opacity: 1; transform: none; transition: none; }
+}
