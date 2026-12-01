@@ -178,3 +178,20 @@ footer a { color: var(--muted); } footer a:hover { color: var(--text); }
   .cursor-glow { display: none; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* ---------- optimizer page ---------- */
+.compare.wide { aspect-ratio: 16 / 9; }
+.appshots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; } @media (max-width: 720px) { .appshots { grid-template-columns: 1fr; } }
+.appshots figure { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+.appshots img { display: block; width: 100%; height: auto; }
+.appshots figcaption { padding: 12px 16px 14px; color: var(--muted); font-size: 14px; }
+.resultcard { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; border-radius: 18px; border: 1px solid var(--line); }
+.pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.plan { padding: 26px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
+.plan small { color: var(--muted); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 12px; }
+.plan b { font-size: 40px; font-weight: 800; letter-spacing: -.03em; }
+.plan p { margin: 0; color: var(--muted); flex: 1; }
+.plan .btn { justify-content: center; }
+.newbox { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center; padding: 28px; border-radius: 24px; background: var(--surface); border: 1px solid var(--line); } @media (max-width: 820px) { .newbox { grid-template-columns: 1fr; } }
+.newbox img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); display: block; }
+.newbox h2 { margin: 10px 0 8px; } .newbox p { color: var(--muted); margin: 0 0 18px; }

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimizer · One-click FPS for Assetto Corsa · dnzFX</title>
+<meta name="description" content="Optimizer is a live FPS app for Assetto Corsa: a one-click benchmark, 35 live settings with real before/after previews, profiles, and your video settings restored automatically.">
+<meta name="theme-color" content="#07060d">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="app.js?v=3" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div><div class="grid-bg"></div></div>
+<div class="cursor-glow" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div><div class="toast" role="status" aria-live="polite"></div>
+
+<nav><div class="wrap"><a class="brand" href="./">dnz<b>FX</b></a>
+  <div class="links"><a href="./">Home</a><a href="optimizer.html" aria-current="page">Optimizer</a><a href="showcase.html">Showcase</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://key.dnzfx.com/key">Get your key</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow"><i></i> New: dnzFX Optimizer</span>
+  <h1><span class="w" style="--w:0">More</span> <span class="w grad" style="--w:1">FPS.</span><br><span class="w" style="--w:2">One</span> <span class="w" style="--w:3">click.</span> <span class="w" style="--w:4">No</span> <span class="w" style="--w:5">restart.</span></h1>
+  <p class="lead">Optimizer benchmarks your PC, turns on the settings that give the most FPS for the least visual cost, and shows you the before and after. Everything changes live, while you drive.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://www.patreon.com/deniz699601/posts/optimizer-free-176969108">Get Optimizer on Patreon <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" href="https://www.youtube.com/watch?v=evXSVHIfmus">Watch the video</a>
+    <a class="btn" href="https://key.dnzfx.com/key">Get your key</a>
+  </div>
+  <div class="stats">
+    <div class="stat" style="--i:0"><b data-to="35">0</b><span>live settings</span></div>
+    <div class="stat" style="--i:1"><b data-to="1">0</b><span>click to benchmark</span></div>
+    <div class="stat" style="--i:2"><b data-to="35">0</b><span>% more FPS in my test</span></div>
+    <div class="stat" style="--i:3"><b data-to="0">0</b><span>restarts needed</span></div>
+  </div>
+</div></header>
+
+<section id="compare"><div class="wrap">
+  <h2 class="reveal">Same drive, more frames</h2>
+  <p class="sub reveal" style="--i:1">Same replay, same moment. In my test the average went from 68 to 92 FPS. Your result depends on your PC, and Optimizer shows the real number on yours.</p>
+  <div class="compare wide reveal" style="--i:2" role="slider" tabindex="0" aria-label="Compare the game before and after Optimizer" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <img src="assets/opt-before.jpg" alt="Assetto Corsa before Optimizer, about 69 FPS" width="1600" height="900">
+    <img class="after" src="assets/opt-after.jpg" alt="The same scene after Optimizer, about 93 FPS" width="1600" height="900">
+    <span class="tag l">Before</span><span class="tag r">After</span>
+    <div class="handle"><div class="knob"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div></div>
+    <span class="hint">Drag to compare</span>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2 class="reveal">What it does</h2><p class="sub reveal" style="--i:1">Built for people who want the frames without hunting through menus.</p>
+  <div class="cards">
+    <div class="card reveal" style="--i:0"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>One-click benchmark</h3><p>Measures your average FPS and 1% low, turns settings on one at a time (cheapest visual cost first) until your target is reached, then measures again.</p></div>
+    <div class="card reveal" style="--i:1"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 15l5-4 4 3 4-5 5 5"/></svg></div><h3>Real previews</h3><p>Hover any setting to see what it does, what it costs and, for most settings, a real before/after screenshot.</p></div>
+    <div class="card reveal" style="--i:2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>35 live settings</h3><p>Rendering, detail, shadows, cars and graphics. Switches, sliders and option pickers, all changing the running game.</p></div>
+    <div class="card reveal" style="--i:3"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Measured on your PC</h3><p>Each tile shows an estimate. After you flip a setting it also shows the FPS change measured on your machine.</p></div>
+    <div class="card reveal" style="--i:4"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h6"/></svg></div><h3>Profiles and mini mode</h3><p>Max FPS, Balanced and Reset all, plus a small pill with live FPS that stays on screen while you drive.</p></div>
+    <div class="card reveal" style="--i:5"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Safe by design</h3><p>Optimizer remembers your original video settings and puts them back on Reset, when the app unloads, or at the next start after a crash.</p></div>
+  </div>
+</div></section>
+
+<section id="app"><div class="wrap">
+  <h2 class="reveal">Inside the app</h2><p class="sub reveal" style="--i:1">A clean dark window with a live FPS graph, your benchmark, and every setting one tap away.</p>
+  <div class="appshots">
+    <figure class="reveal" style="--i:0"><img src="assets/opt-app-benchmark.jpg" alt="The Overview page running a benchmark with the live FPS graph" width="1600" height="900" loading="lazy"><figcaption>Overview: live FPS, 1% low, benchmark and profiles</figcaption></figure>
+    <figure class="reveal" style="--i:1"><img src="assets/opt-app-previews.jpg" alt="A setting preview card with before and after screenshots" width="1600" height="900" loading="lazy"><figcaption>Hover a setting for a preview and its cost</figcaption></figure>
+    <figure class="reveal" style="--i:2"><img src="assets/opt-app-detail.jpg" alt="The Detail tab with level of detail settings" width="1600" height="900" loading="lazy"><figcaption>Detail, shadows, cars and graphics tabs</figcaption></figure>
+    <figure class="reveal" style="--i:3"><img src="assets/opt-app-overview.jpg" alt="The Overview page showing 99 FPS and the In use list" width="1600" height="900" loading="lazy"><figcaption>See exactly which settings are on, and undo any of them</figcaption></figure>
+  </div>
+  <h3 class="reveal" style="margin:36px 0 12px;text-align:center">The result card</h3>
+  <p class="sub reveal" style="text-align:center">After a benchmark you get a before/after card you can save as an image or copy as text.</p>
+  <img class="resultcard reveal" src="assets/opt-result.png" alt="Benchmark result card: 68 to 92 average FPS, plus 35 percent" width="760" height="292" loading="lazy">
+</div></section>
+
+<section id="get"><div class="wrap">
+  <h2 class="reveal">How to get it</h2><p class="sub reveal" style="--i:1">One license key, permanent, no renewals. It binds to the first PC that activates it.</p>
+  <div class="pricing">
+    <div class="plan reveal" style="--i:0"><small>Patreon post</small><b>$10</b><p>One-time purchase. Optimizer only. After you buy, log in on the key page with the same Patreon account and your key is issued automatically.</p><a class="btn primary" href="https://www.patreon.com/deniz699601/posts/optimizer-free-176969108">Buy on Patreon</a></div>
+    <div class="plan reveal" style="--i:1"><small>Alpha Tier and VIP</small><b>Included</b><p>One key unlocks Optimizer and dnzFX. Get it on the key page, or with <code>/getkey</code> in the Discord.</p><a class="btn" href="https://key.dnzfx.com/key">Get your key</a></div>
+  </div>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <h2 class="reveal">Get started in four steps</h2><p class="sub reveal" style="--i:1">You need Custom Shaders Patch.</p>
+  <ol class="steps">
+    <li class="reveal" style="--i:0"><div><b>Download</b> <b>Optimizer Installer.exe</b> from the Patreon post and run it, or copy the <code>Optimizer</code> folder from the zip to <code>assettocorsa\apps\lua\Optimizer</code>.</div></li>
+    <li class="reveal" style="--i:1"><div><b>Get your key</b> on <a href="https://key.dnzfx.com/key">key.dnzfx.com/key</a>: log in with Discord, then Patreon.</div></li>
+    <li class="reveal" style="--i:2"><div>Start Assetto Corsa and enable <b>Optimizer</b> in the in-game app list.</div></li>
+    <li class="reveal" style="--i:3"><div>Paste the key on the unlock screen and press <b>Activate</b>. Then press <b>Start benchmark</b>.</div></li>
+  </ol>
+</div></section>
+
+<section id="verify"><div class="wrap">
+  <h2 class="reveal">Verify your download</h2><p class="sub reveal" style="--i:1">The installer is not code-signed yet, so Windows may show a SmartScreen warning. Click <b>More info &gt; Run anyway</b> and compare this hash with your file.</p>
+  <div class="hashbox reveal" style="--i:2"><div class="hv"><small>Optimizer Installer.exe · SHA-256</small><code id="sha">a50441b11ab1a0f3eb6016785bd8e0a5c834d1b6ebd8c4578ad55d8253def65a</code></div><button class="copy" data-copy="#sha">Copy hash</button></div>
+  <p class="sub reveal" style="margin-top:14px">In PowerShell: <code>Get-FileHash ".\Optimizer Installer.exe" -Algorithm SHA256</code></p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 class="reveal">FAQ</h2><p class="sub reveal" style="--i:1">&nbsp;</p>
+  <details class="reveal"><summary>How much FPS will I gain?</summary><p>It depends on whether your CPU or GPU is the bottleneck. Run the benchmark: it measures your real FPS before and after. In my own test it went from 68 to 92 average FPS.</p></details>
+  <details class="reveal"><summary>Does it change my game files?</summary><p>The Graphics tab edits your real video settings. Optimizer remembers the originals and restores them when you press Reset all, when the app unloads, or at the next start after a crash. Closing the window only hides it.</p></details>
+  <details class="reveal"><summary>My purchase is not found</summary><p>Patreon can take a few minutes to report a new purchase. Wait five minutes and press the button again, and make sure you log in with the Patreon account you bought with. Still stuck? Open a ticket with <code>/create-ticket</code> in the Discord.</p></details>
+  <details class="reveal"><summary>I changed PC</summary><p>Run <code>/resetpc</code> in the Discord. Your key moves to the next PC that activates it.</p></details>
+  <details class="reveal"><summary>Does it work offline?</summary><p>Yes. A new key needs an internet connection once. After that it runs offline.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© 2026 dnz. All rights reserved. dnzFX and Optimizer are proprietary software.</div>
+  <div><a href="./">Home</a> · <a href="showcase.html">Showcase</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy</a> · <a href="https://www.patreon.com/deniz699601">Patreon</a> · <a href="https://discord.gg/jG8nJYTgBx">Discord</a> · <a href="https://key.dnzfx.com/key">Get your key</a></div>
+  <div style="flex-basis:100%">Not affiliated with Kunos Simulazioni, Steam, Patreon, Discord or the makers of Custom Shaders Patch. All trademarks belong to their owners.</div>
+</div></footer>
+</body></html>
