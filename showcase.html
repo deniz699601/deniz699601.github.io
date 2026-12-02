@@ -4,79 +4,91 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Showcase · dnzFX</title>
 <meta name="description" content="Screenshots of Assetto Corsa with dnzFX V11: sunlit roads, golden hour, hazy dusk, cockpit and close-ups.">
-<meta name="theme-color" content="#07060d">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="style.css?v=5"><link rel="stylesheet" href="motion.css?v=1">
-<script src="app.js?v=3" defer></script><script src="motion.js?v=1" defer></script>
+<meta name="theme-color" content="#0b0714">
+<script>document.documentElement.classList.add('js');if(!(window.CSS&&CSS.supports('animation-timeline: view()')))document.documentElement.classList.add('nosdt')</script>
+<link rel="preload" href="fonts/PlayfairDisplay.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css?v=15"><link rel="stylesheet" href="scenes.css?v=5">
+<script src="mode.js?v=1" defer></script><script src="site.js?v=3" defer></script>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div><div class="grid-bg"></div></div>
-<div class="cursor-glow" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div><div class="toast" role="status" aria-live="polite"></div>
+<div class="tones" aria-hidden="true"><i class="t-night"></i><i class="t-gold"></i></div>
+<div class="toast" role="status" aria-live="polite"></div>
 
-<nav><div class="wrap"><a class="brand" href="./">dnz<b>FX</b></a>
-  <div class="links"><a href="./">Home</a><a href="optimizer.html">Optimizer</a><a href="showcase.html" aria-current="page">Showcase</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://key.dnzfx.com/key">Get your key</a></div></div></nav>
+<nav class="nav" aria-label="Main">
+  <div class="l"><a href="optimizer.html"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Optimizer</a><a href="showcase.html" aria-current="page"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></svg>Showcase</a></div>
+  <a class="logo" href="./" aria-label="dnzFX home">dnz<b>FX</b></a>
+  <div class="r"><a href="https://key.dnzfx.com/key"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><span class="hide-s">Get your key</span><span class="show-s">Key</span></a><a class="btn primary b-patreon" href="https://www.patreon.com/deniz699601"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="15" cy="9.5" r="6.5"/><rect x="2" y="3" width="4" height="18" rx="1"/></svg>Patreon</a></div>
+</nav>
 
-<main class="wrap">
-  <header class="page-head">
-    <span class="eyebrow"><i></i> Real in-game screenshots</span>
-    <h1 style="margin-top:18px">The <span class="grad">showcase</span></h1>
-    <p class="sub" style="margin-top:14px">Nine shots straight from Assetto Corsa with dnzFX V11. Click any picture to open it full size, then use the arrow keys or swipe.</p>
-  </header>
+<main>
+  <header class="page-head" data-tone="paper"><div class="wrap">
+    <p class="kicker">Real in-game screenshots</p>
+    <h1 class="settle">The <em>showcase</em></h1>
+    <p class="sub settle">Nine shots straight from Assetto Corsa with dnzFX V11. Click any picture to open it full size, then use the arrow keys or swipe.</p>
+  </div></header>
 
-  <section style="padding-top:8px">
-    <h2 class="reveal">Default vs V11</h2><p class="sub reveal" style="--i:1">Drag the line to wipe between the two looks.</p>
-    <div class="compare reveal" style="--i:2" role="slider" tabindex="0" aria-label="Compare the Default look with the dnzFX V11 look" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+  <section class="cmp" data-tone="paper" style="padding-top:0"><div class="wrap">
+    <div class="head"><h2 class="sc ub">Default vs V11</h2><p class="sub sc ub">Drag the line to wipe between the two looks.</p></div>
+    <div class="compare sc" role="slider" tabindex="0" aria-label="Compare the Default look with the dnzFX V11 look" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
       <img src="assets/compare-default.jpg?v=2" alt="Assetto Corsa with the default look" width="1600" height="900">
       <img class="after" src="assets/compare-v11.jpg?v=2" alt="The same scene with dnzFX V11" width="1600" height="900">
       <span class="tag l">Default</span><span class="tag r">dnzFX V11</span>
-      <div class="handle"><div class="knob"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div></div>
+      <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div></div>
       <span class="hint">Drag to compare</span>
     </div>
-  </section>
+  </div></section>
 
-  <section>
-    <h2 class="reveal">Optimizer</h2><p class="sub reveal" style="--i:1">The one-click FPS app, running inside the game. <a href="optimizer.html">See what it does</a>.</p>
-    <div class="teaser">
-      <a class="reveal" style="--i:0" href="optimizer.html"><img src="assets/opt-app-benchmark.jpg" alt="Optimizer running a benchmark" loading="lazy"></a>
-      <a class="reveal" style="--i:1" href="optimizer.html"><img src="assets/opt-app-previews.jpg" alt="Optimizer setting preview with before and after" loading="lazy"></a>
-      <a class="reveal" style="--i:2" href="optimizer.html"><img src="assets/opt-app-overview.jpg" alt="Optimizer overview with live FPS" loading="lazy"></a>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="reveal">Gallery</h2>
-    <div class="chips reveal" style="--i:1" role="group" aria-label="Filter screenshots">
-      <button class="chip" data-filter="all" aria-pressed="true">All</button>
-      <button class="chip" data-filter="sunlit" aria-pressed="false">Sunlit</button>
-      <button class="chip" data-filter="sunset" aria-pressed="false">Sunset</button>
-      <button class="chip" data-filter="moody" aria-pressed="false">Moody</button>
-      <button class="chip" data-filter="closeup" aria-pressed="false">Close-up</button>
-      <button class="chip" data-filter="cockpit" aria-pressed="false">Cockpit</button>
+  <section id="gallery" data-tone="night" aria-labelledby="gal-h"><div class="wrap">
+    <div class="head"><h2 id="gal-h" class="sc ub">Gallery</h2><p class="sub sc ub">Filter by light, then open any shot.</p></div>
+    <div class="chips sc ub" role="group" aria-label="Filter screenshots">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="sunlit" aria-pressed="false">Sunlit</button>
+      <button class="chip" type="button" data-filter="sunset" aria-pressed="false">Sunset</button>
+      <button class="chip" type="button" data-filter="moody" aria-pressed="false">Moody</button>
+      <button class="chip" type="button" data-filter="closeup" aria-pressed="false">Close-up</button>
+      <button class="chip" type="button" data-filter="cockpit" aria-pressed="false">Cockpit</button>
     </div>
     <div class="gallery">
-      <button class="shot reveal" style="--i:0" data-tags="sunset" data-full="assets/gal-01.jpg" data-title="Wet road, sunset behind the car" data-alt="A pink BMW M4 drifting on a wet highway with the sunset behind it"><img src="assets/gal-01.jpg" alt="" loading="lazy"><span class="cap">Wet road at sunset<small>Reflections on the asphalt</small></span></button>
-      <button class="shot reveal" style="--i:1" data-tags="sunlit" data-full="assets/gal-02.jpg" data-title="Sun over the highway" data-alt="A BMW M4 sliding through traffic under a bright sun"><img src="assets/gal-02.jpg" alt="" loading="lazy"><span class="cap">Sun over the highway<small>Sliding through traffic</small></span></button>
-      <button class="shot reveal" style="--i:2" data-tags="sunlit" data-full="assets/gal-03.jpg" data-title="Low sun flare" data-alt="A car driving toward a low sun with a soft glow over the road"><img src="assets/gal-03.jpg" alt="" loading="lazy"><span class="cap">Low sun flare<small>Soft glow and bounce light</small></span></button>
-      <button class="shot reveal" style="--i:3" data-tags="closeup" data-full="assets/gal-04.jpg" data-title="Close-up: paint and wheel" data-alt="Close-up of the front of a pink BMW M4 and its wheel"><img src="assets/gal-04.jpg" alt="" loading="lazy"><span class="cap">Close-up<small>Paint, wheel and shadow depth</small></span></button>
-      <button class="shot reveal" style="--i:4" data-tags="cockpit" data-full="assets/gal-05.jpg" data-title="Cockpit view" data-alt="Inside the car looking down the road through a wet windscreen"><img src="assets/gal-05.jpg" alt="" loading="lazy"><span class="cap">Cockpit<small>Water on the glass</small></span></button>
-      <button class="shot reveal" style="--i:5" data-tags="sunset" data-full="assets/gal-06.jpg" data-title="Golden hour" data-alt="A pink BMW M4 on the highway under a golden sunset sky"><img src="assets/gal-06.jpg" alt="" loading="lazy"><span class="cap">Golden hour<small>Warm sky, long light</small></span></button>
-      <button class="shot reveal" style="--i:6" data-tags="moody" data-full="assets/gal-07.jpg" data-title="Hazy dusk" data-alt="A BMW M4 on a hazy highway at dusk with a pale sun low on the horizon"><img src="assets/gal-07.jpg" alt="" loading="lazy"><span class="cap">Hazy dusk<small>The moody look</small></span></button>
-      <button class="shot reveal" style="--i:7" data-tags="sunlit" data-full="assets/gal-08.jpg" data-title="Drift past the overpass" data-alt="A BMW M4 drifting under an overpass with traffic ahead"><img src="assets/gal-08.jpg" alt="" loading="lazy"><span class="cap">Past the overpass<small>Depth and contrast</small></span></button>
-      <button class="shot reveal" style="--i:8" data-tags="sunlit" data-full="assets/gal-09.jpg" data-title="Sunlit traffic" data-alt="A BMW M4 driving in traffic on a sunny highway"><img src="assets/gal-09.jpg" alt="" loading="lazy"><span class="cap">Sunlit traffic<small>Clean highlights</small></span></button>
+      <button class="shot" type="button" data-tags="sunset" data-full="assets/gal-01.jpg" data-title="Wet road, sunset behind the car" data-alt="A pink BMW M4 drifting on a wet highway with the sunset behind it"><img class="sc" src="assets/gal-01.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Wet road at sunset<small>Reflections on the asphalt</small></span></button>
+      <button class="shot" type="button" data-tags="sunset" data-full="assets/gal-10.jpg" data-title="Sunset over the rooftop" data-alt="A Mercedes parked on a wet rooftop with the sun low behind the buildings"><img class="sc" src="assets/gal-10.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Rooftop sunset<small>Warm light on wet asphalt</small></span></button>
+      <button class="shot" type="button" data-tags="sunlit" data-full="assets/gal-03.jpg" data-title="Low sun flare" data-alt="A car driving toward a low sun with a soft glow over the road"><img class="sc" src="assets/gal-03.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Low sun flare<small>Soft glow and bounce light</small></span></button>
+      <button class="shot" type="button" data-tags="closeup" data-full="assets/gal-04.jpg" data-title="Close-up: paint and wheel" data-alt="Close-up of the front of a pink BMW M4 and its wheel"><img class="sc" src="assets/gal-04.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Close-up<small>Paint, wheel and shadow depth</small></span></button>
+      <button class="shot" type="button" data-tags="cockpit" data-full="assets/gal-05.jpg" data-title="Cockpit view" data-alt="Inside the car looking down the road through a wet windscreen"><img class="sc" src="assets/gal-05.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Cockpit<small>Water on the glass</small></span></button>
+      <button class="shot" type="button" data-tags="sunset" data-full="assets/gal-06.jpg" data-title="Golden hour" data-alt="A pink BMW M4 on the highway under a golden sunset sky"><img class="sc" src="assets/gal-06.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Golden hour<small>Warm sky, long light</small></span></button>
+      <button class="shot" type="button" data-tags="moody" data-full="assets/gal-07.jpg" data-title="Hazy dusk" data-alt="A BMW M4 on a hazy highway at dusk with a pale sun low on the horizon"><img class="sc" src="assets/gal-07.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Hazy dusk<small>The moody look</small></span></button>
+      <button class="shot" type="button" data-tags="moody" data-full="assets/gal-11.jpg" data-title="Dark rooftop, tail lights" data-alt="A Mercedes on a dark rooftop at night with glowing red tail lights"><img class="sc" src="assets/gal-11.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">After dark<small>Deep shadows, glowing tail lights</small></span></button>
+      <button class="shot" type="button" data-tags="sunlit" data-full="assets/gal-09.jpg" data-title="Sunlit traffic" data-alt="A BMW M4 driving in traffic on a sunny highway"><img class="sc" src="assets/gal-09.jpg" alt="" width="1600" height="900" loading="lazy"><span class="cap">Sunlit traffic<small>Clean highlights</small></span></button>
     </div>
-    <p class="sub" style="margin-top:22px;font-size:14px">Screenshots show a BMW M4 car mod and a highway track mod from the community. dnzFX itself does not include any car or track.</p>
-  </section>
+    <p class="note-small">Screenshots show a BMW M4 car mod and a highway track mod from the community. dnzFX itself does not include any car or track.</p>
+  </div></section>
+
+  <section data-tone="gold" aria-labelledby="opt-h"><div class="wrap">
+    <div class="head"><h2 id="opt-h" class="sc ub">Optimizer</h2><p class="sub sc ub">The one-click FPS app, running inside the game. <a href="optimizer.html">See what it does</a>.</p></div>
+    <div class="tilts three">
+      <a class="sc" href="optimizer.html"><img src="assets/opt-app-benchmark.jpg" alt="Optimizer running a benchmark" width="1600" height="900" loading="lazy"></a>
+      <a class="sc" href="optimizer.html"><img src="assets/opt-app-previews.jpg" alt="Optimizer setting preview with before and after" width="1600" height="900" loading="lazy"></a>
+      <a class="sc" href="optimizer.html"><img src="assets/opt-app-overview.jpg" alt="Optimizer overview with live FPS" width="1600" height="900" loading="lazy"></a>
+    </div>
+  </div></section>
 </main>
 
 <div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
-  <button class="lb-btn lb-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
-  <button class="lb-btn lb-prev" aria-label="Previous picture"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <button class="lb-btn lb-next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button class="lb-btn lb-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
   <figure><img alt=""><figcaption></figcaption></figure>
 </div>
 
-<footer><div class="wrap">
-  <div>© 2026 dnz. All rights reserved.</div>
-  <div><a href="./">Home</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy</a> · <a href="https://www.patreon.com/deniz699601">Patreon</a> · <a href="https://discord.gg/jG8nJYTgBx">Discord</a> · <a href="https://key.dnzfx.com/key">Get your key</a></div>
-</div></footer>
+<footer data-tone="paper">
+  <div class="fwrap">
+    <div class="works"><span>dnzFX works with</span><b>Content Manager</b><b>Custom Shaders Patch</b><b>Pure</b></div>
+    <div class="fcols">
+      <div><a class="logo" href="./">dnz<b>FX</b></a><p>Filmic graphics and a one-click FPS app for Assetto Corsa.</p></div>
+      <div><h3>Site</h3><ul class="gbtns"><li><a class="gb gb-n" href="./"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Home</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-n" href="optimizer.html"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Optimizer</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-n" href="showcase.html"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></svg><span>Showcase</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div>
+      <div><h3>Get it</h3><ul class="gbtns"><li><a class="gb gb-patreon" href="https://www.patreon.com/deniz699601" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="15" cy="9.5" r="6.5"/><rect x="2" y="3" width="4" height="18" rx="1"/></svg><span>Patreon</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-key" href="https://key.dnzfx.com/key"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><span>Get your key</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-discord" href="https://discord.gg/jG8nJYTgBx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19 19 0 0 0 15.6 3l-.2.4a17.6 17.6 0 0 1 4.2 1.3 16 16 0 0 0-15.2 0A17.6 17.6 0 0 1 8.6 3.4L8.4 3a19 19 0 0 0-4.7 1.4C.7 8.9-.1 13.3.3 17.6a19 19 0 0 0 5.8 2.9l1.2-1.9a12 12 0 0 1-1.9-.9l.5-.4a13.6 13.6 0 0 0 11.6 0l.5.4c-.6.4-1.2.7-1.9.9l1.2 1.9a19 19 0 0 0 5.8-2.9c.5-5-.8-9.3-3.8-13.2ZM8.3 15c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7.4 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/></svg><span>Discord</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-youtube" href="https://www.youtube.com/watch?v=J1QVWR6Qpg8&amp;t=8s" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2C1.5 10.1 1.5 12 1.5 12s0 1.9.5 3.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-3.8.5-3.8s0-1.9-.5-3.8ZM10 15V9l5.2 3L10 15Z"/></svg><span>dnzFX V11 video</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-youtube" href="https://www.youtube.com/watch?v=evXSVHIfmus" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2C1.5 10.1 1.5 12 1.5 12s0 1.9.5 3.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-3.8.5-3.8s0-1.9-.5-3.8ZM10 15V9l5.2 3L10 15Z"/></svg><span>Optimizer video</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div>
+      <div><h3>Legal</h3><ul class="gbtns"><li><a class="gb gb-n" href="terms.html"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg><span>Terms of Service</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a class="gb gb-n" href="privacy.html"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Privacy</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></div>
+    </div>
+  </div>
+  <div class="wrap"><span>© 2026 dnz. All rights reserved.</span><span>Not affiliated with Kunos Simulazioni, Steam, Patreon, Discord or the makers of Custom Shaders Patch and Pure. All trademarks belong to their owners.</span></div>
+</footer>
 </body></html>
