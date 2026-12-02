@@ -134,3 +134,14 @@
     lb.addEventListener('touchend', (e) => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); sx = null; });
   }
 })();
+
+/* Privacy-friendly visit counter: no cookies, no third party. Sends the page path, referrer and screen width to our own server
+   (see privacy.html). Skipped on localhost and when the browser sends Do Not Track or Global Privacy Control. */
+(() => {
+  if (!/^(www\.)?dnzfx\.com$/.test(location.hostname)) return;
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  const send = (k) => { try { navigator.sendBeacon('https://key.dnzfx.com/t', JSON.stringify({ p: location.pathname, r: document.referrer, w: innerWidth, k })); } catch (e) {} };
+  send('v');
+  let beats = 0;
+  const t = setInterval(() => { if (document.visibilityState === 'visible' && ++beats <= 30) send('h'); else if (beats > 30) clearInterval(t); }, 60000);
+})();
