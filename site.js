@@ -136,10 +136,9 @@
 })();
 
 /* Privacy-friendly visit counter: no cookies, no third party. Sends the page path, referrer and screen width to our own server
-   (see privacy.html). Skipped on localhost and when the browser sends Do Not Track or Global Privacy Control. */
+   (see privacy.html). Skipped on localhost. */
 (() => {
   if (!/^(www\.)?dnzfx\.com$/.test(location.hostname)) return;
-  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
   const send = (k) => { try { navigator.sendBeacon('https://key.dnzfx.com/t', JSON.stringify({ p: location.pathname, r: document.referrer, w: innerWidth, k })); } catch (e) {} };
   send('v');
   let beats = 0;
