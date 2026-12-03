@@ -115,15 +115,23 @@
 .scene-copy .flist li:nth-child(4) { --a: .65; } .scene-copy .flist li:nth-child(5) { --a: .7; } .scene-copy .flist li:nth-child(6) { --a: .75; }
 .scene-tag { position: absolute; right: var(--gut); bottom: 22px; font-size: 13px; color: rgba(239, 233, 223, .85); animation-name: fade-in; --a: .4; --l: .1; }
 @media (max-height: 940px) and (min-width: 761px) { .scene-copy .flist span { display: none; } }
-/* phones: no pinning; the photo sits above the list */
+/* phones: same pinned scene as desktop; the shade covers the whole photo and the list is compact so it fits one screen */
 @media (max-width: 760px) {
-  .scene { height: auto; }
-  .scene .stage { position: relative; height: auto; display: block; overflow: visible; padding-top: 0; }
-  .bleed { position: relative; aspect-ratio: 4 / 5; }
-  .shade { display: none; }
-  .scene-copy { padding: 48px 0 24px; }
-  .scene .sc { animation: none; }
-  .scene-tag { bottom: auto; top: 12px; }
+  .shade { background: linear-gradient(180deg, rgba(10, 9, 12, .72), rgba(10, 9, 12, .86) 45%, rgba(10, 9, 12, .8)); }
+  .scene-copy h2 { font-size: 30px; margin-bottom: 8px; }
+  .scene-copy .kicker { margin-bottom: 10px; }
+  .scene-copy .flist li { padding: 9px 0 10px; }
+  .scene-copy .flist b { font-size: 16px; margin-bottom: 2px; } .scene-copy .flist span { font-size: 13px; line-height: 1.4; }
+  .scene-tag { bottom: 12px; }
+}
+@media (max-width: 760px) and (max-height: 779px) { .scene-copy .flist span { display: none; } }
+
+/* phones and touch screens: the poster row is swiped by hand instead of drifting with the scroll */
+@media (max-width: 760px), (pointer: coarse) {
+  .posters .prow { width: auto; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); overscroll-behavior-x: contain; scrollbar-width: none; animation: none; }
+  .posters .prow::-webkit-scrollbar { display: none; }
+  .posters .poster { flex: none; width: min(68vw, 330px); scroll-snap-align: start; }
+  .posters .pimg { animation: none; }
 }
 
 /* ================= Optimizer scene (deep blue) ================= */
@@ -146,5 +154,5 @@
   .float:hover, .hero .reel:hover { scale: none; }
   .ub { animation-name: unblur-calm; }
   .hero h1 .w, .hero-side, .hero-stage, .settle, .page-head .kicker { animation-name: unblur-calm; }
-  @media (min-width: 761px) { .scene { height: 220vh; } }
+  .scene { height: 220vh; }
 }

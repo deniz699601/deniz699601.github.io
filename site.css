@@ -321,6 +321,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; a
 @media (max-width: 760px) { .nav .ni { display: none; } .nav a:not(.logo):not(.btn) { padding: 0 11px; } }
 @media (prefers-reduced-motion: reduce) { .nav a:not(.logo):not(.btn):hover, .nav a:hover .ni { transform: none; } }
 
+/* phones: logo, three links and Buy must fit one row */
+@media (max-width: 760px) {
+  .nav { padding: 4px 5px 4px 12px; }
+  .nav .l, .nav .r { gap: 4px; }
+  .nav .logo { font-size: 18px; }
+  .nav .l a, .nav .r a:not(.btn) { font-size: 12.5px; }
+  .nav a:not(.logo):not(.btn) { padding: 0 9px; }
+  .nav .btn.b-buy { min-height: 40px; padding: 0 13px; gap: 6px; font-size: 13px; }
+  .nav .btn.b-buy .bi { display: none; }
+}
+@media (max-width: 374px) {
+  .nav { padding-left: 9px; gap: 3px; } .nav .l, .nav .r { gap: 3px; } .nav .logo { font-size: 15px; }
+  .nav .l a, .nav .r a:not(.btn) { font-size: 11.5px; } .nav a:not(.logo):not(.btn) { padding: 0 6px; } .nav .btn.b-buy { padding: 0 9px; font-size: 12px; }
+}
+
 /* ---------- plans / buy section ---------- */
 .offers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: stretch; }
 .offer { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 26px 22px 22px; border-radius: 22px; border: 1px solid color-mix(in srgb, var(--fg) 16%, transparent); background: color-mix(in srgb, var(--fg) 5%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: inset 0 1px 0 color-mix(in srgb, #fff 14%, transparent); transition: transform .4s var(--ease), border-color .3s, box-shadow .4s; }
