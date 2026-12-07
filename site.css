@@ -7,14 +7,14 @@
 @font-face { font-family: "Geist"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/geist-sans.woff2) format("woff2"); }
 
 /* tone colours transition when a scene takes over the middle of the screen (site.js sets html[data-tone]) */
-@property --fg { syntax: "<color>"; inherits: true; initial-value: #f1ecfa; }
-@property --mut { syntax: "<color>"; inherits: true; initial-value: #aaa3c4; }
-@property --line { syntax: "<color>"; inherits: true; initial-value: rgba(241, 236, 250, .16); }
-@property --tbg { syntax: "<color>"; inherits: true; initial-value: #0b0714; }
+@property --fg { syntax: "<color>"; inherits: true; initial-value: #f2f2f4; }
+@property --mut { syntax: "<color>"; inherits: true; initial-value: #a9a9b1; }
+@property --line { syntax: "<color>"; inherits: true; initial-value: rgba(242, 242, 244, .16); }
+@property --tbg { syntax: "<color>"; inherits: true; initial-value: #050506; }
 
 :root {
-  --paper: #0b0714; --paper2: #1a1230; --ink: #f1ecfa; --night: #06040c; --gold: #0c1a3a; --purple: #a66bff;
-  --fg: #f1ecfa; --mut: #aaa3c4; --line: rgba(241, 236, 250, .16); --tbg: #0b0714;
+  --paper: #050506; --paper2: #151517; --ink: #f2f2f4; --night: #030304; --gold: #0c1a3a; --purple: #a66bff;
+  --fg: #f2f2f4; --mut: #a9a9b1; --line: rgba(242, 242, 244, .16); --tbg: #050506;
   --serif: "Playfair Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: "Geist", "Segoe UI", system-ui, -apple-system, sans-serif;
   --mono: "Cascadia Mono", Consolas, monospace;
@@ -22,14 +22,14 @@
   --gut: clamp(16px, 4vw, 56px);
   transition: --fg .8s ease, --mut .8s ease, --line .8s ease, --tbg .8s ease;
 }
-html[data-tone="night"] { --fg: #efe9df; --mut: #a39c92; --line: rgba(239, 233, 223, .18); --tbg: #06040c; }
+html[data-tone="night"] { --fg: #efe9df; --mut: #a39c92; --line: rgba(239, 233, 223, .18); --tbg: #030304; }
 html[data-tone="gold"] { --fg: #eaf0ff; --mut: #a9b6d9; --line: rgba(234, 240, 255, .18); --tbg: #0c1a3a; }
 /* without JS every scene paints its own background */
 html:not(.js) [data-tone="night"] { --fg: #efe9df; --mut: #a39c92; --line: rgba(239, 233, 223, .18); background: var(--night); color: var(--fg); }
 html:not(.js) [data-tone="gold"] { --fg: #eaf0ff; --mut: #a9b6d9; --line: rgba(234, 240, 255, .18); background: var(--gold); color: var(--fg); }
 
 * { box-sizing: border-box; margin: 0; }
-html { background: radial-gradient(80% 55% at 12% 0%, rgba(179, 107, 255, .26), transparent 62%), radial-gradient(70% 50% at 92% 28%, rgba(124, 92, 255, .2), transparent 62%), radial-gradient(60% 45% at 40% 100%, rgba(77, 184, 255, .08), transparent 65%), var(--paper) fixed; scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+html { background: radial-gradient(70% 50% at 14% 0%, rgba(255, 255, 255, .07), transparent 65%), radial-gradient(60% 45% at 90% 30%, rgba(190, 200, 225, .055), transparent 65%), radial-gradient(60% 45% at 40% 100%, rgba(255, 255, 255, .04), transparent 65%), var(--paper) fixed; scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
 body { color: var(--fg); font: 400 17px/1.6 var(--sans); letter-spacing: -.006em; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 img, video { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; transition: text-decoration-color .2s; }
@@ -43,6 +43,9 @@ code { font: .88em/1.4 var(--mono); background: color-mix(in srgb, var(--fg) 8%,
 /* fixed colour fields behind everything; only opacity changes */
 .tones { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
 .tones i { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease; }
+/* soft blurred photo glow on the black base */
+.tones::after { content: ""; position: absolute; inset: -12%; background: url(assets/bg-blur.jpg) center / cover; filter: blur(70px) saturate(.55) brightness(.42); opacity: .5; transition: opacity .9s ease; }
+html[data-tone="gold"] .tones::after { opacity: 0; }
 .tones .t-night { background: var(--night); } .tones .t-gold { background: radial-gradient(120% 90% at 70% 20%, #1c3a78, var(--gold) 55%, #070f26); }
 html[data-tone="night"] .t-night, html[data-tone="gold"] .t-gold { opacity: 1; }
 
@@ -297,12 +300,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; a
 .facts li::before { display: none; }
 .facts li svg { width: 18px; height: 18px; flex: none; color: var(--purple); }
 .facts li:hover { transform: translateY(-2px); border-color: var(--purple); background: color-mix(in srgb, var(--purple) 16%, transparent); }
-.scene-tag { display: inline-flex; align-items: center; gap: 9px; padding: 8px 15px; border-radius: 99px; font-weight: 600; color: #fff; background: rgba(20, 10, 40, .42); border: 1px solid rgba(255, 255, 255, .22); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 10px 28px -10px rgba(0, 0, 0, .55); }
+.scene-tag { display: inline-flex; align-items: center; gap: 9px; padding: 8px 15px; border-radius: 99px; font-weight: 600; color: #fff; background: rgba(8, 8, 10, .5); border: 1px solid rgba(255, 255, 255, .22); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 10px 28px -10px rgba(0, 0, 0, .55); }
 .scene-tag i { width: 7px; height: 7px; border-radius: 50%; background: #3ddc97; animation: cap-ping 2.2s ease-out infinite; }
 .tilts figure.zoomable { position: relative; cursor: zoom-in; }
 .tilts figure.zoomable img { transition: transform .8s var(--ease), filter .4s; }
 .tilts figure.zoomable:hover img, .tilts figure.zoomable:focus-visible img { transform: scale(1.035); filter: brightness(1.08); }
-.zoomtag { position: absolute; top: 14px; right: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px 8px 11px; border-radius: 99px; font: 600 13px/1 var(--sans); color: #fff; background: rgba(20, 10, 40, .5); border: 1px solid rgba(255, 255, 255, .25); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); opacity: 0; transform: translateY(-6px); transition: opacity .3s, transform .35s var(--ease); pointer-events: none; }
+.zoomtag { position: absolute; top: 14px; right: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px 8px 11px; border-radius: 99px; font: 600 13px/1 var(--sans); color: #fff; background: rgba(8, 8, 10, .55); border: 1px solid rgba(255, 255, 255, .25); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); opacity: 0; transform: translateY(-6px); transition: opacity .3s, transform .35s var(--ease); pointer-events: none; }
 .zoomtag svg { width: 16px; height: 16px; }
 .tilts figure.zoomable:hover .zoomtag, .tilts figure.zoomable:focus-visible .zoomtag { opacity: 1; transform: none; }
 @media (hover: none) { .zoomtag { opacity: 1; transform: none; } }
