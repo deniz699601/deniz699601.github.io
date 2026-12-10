@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#050506">
 <script>document.documentElement.classList.add('js');if(!(window.CSS&&CSS.supports('animation-timeline: view()')))document.documentElement.classList.add('nosdt')</script>
 <link rel="preload" href="fonts/PlayfairDisplay.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=21"><link rel="stylesheet" href="scenes.css?v=12">
-<script src="mode.js?v=1" defer></script><script src="site.js?v=4" defer></script>
+<link rel="stylesheet" href="site.css?v=22"><link rel="stylesheet" href="scenes.css?v=12">
+<script src="mode.js?v=1" defer></script><script src="site.js?v=5" defer></script>
 </head>
 <body>
 <div class="tones" aria-hidden="true"><i class="t-night"></i><i class="t-gold"></i></div>
@@ -45,11 +45,18 @@
 <section id="compare" class="cmp" data-tone="paper"><div class="wrap">
   <div class="head"><h2 class="sc ub">Same road. New light.</h2><p class="sub sc ub">Drag the line, or focus it and use the arrow keys. The default look is on the left, dnzFX V11 on the right.</p></div>
   <div class="compare sc" role="slider" tabindex="0" aria-label="Compare the Default look with the dnzFX V11 look" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-    <img src="assets/compare-default.jpg?v=2" alt="Assetto Corsa with the default look" width="1600" height="900" loading="lazy">
-    <img class="after" src="assets/compare-v11.jpg?v=2" alt="The same scene with dnzFX V11" width="1600" height="900" loading="lazy">
+    <img src="assets/cmp-closeup-default.jpg" alt="Assetto Corsa with the default look" width="1600" height="900" loading="lazy">
+    <img class="after" src="assets/cmp-closeup-v11.jpg" alt="The same scene with dnzFX V11" width="1600" height="900" loading="lazy">
     <span class="tag l">Default</span><span class="tag r">dnzFX V11</span>
     <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div></div>
     <span class="hint">Drag to compare</span>
+  </div>
+  <div class="picks sc" role="group" aria-label="Choose a scene to compare">
+    <button type="button" data-shot="closeup" aria-pressed="true"><img src="assets/cmp-closeup-thumb.jpg" alt="" width="640" height="360" loading="lazy"><span>Close-up</span></button>
+    <button type="button" data-shot="sky" aria-pressed="false"><img src="assets/cmp-sky-thumb.jpg" alt="" width="640" height="360" loading="lazy"><span>Blue sky</span></button>
+    <button type="button" data-shot="sun" aria-pressed="false"><img src="assets/cmp-sun-thumb.jpg" alt="" width="640" height="360" loading="lazy"><span>High sun</span></button>
+    <button type="button" data-shot="night" aria-pressed="false"><img src="assets/cmp-night-thumb.jpg" alt="" width="640" height="360" loading="lazy"><span>Night</span></button>
+    <button type="button" data-shot="avenue" aria-pressed="false"><img src="assets/cmp-avenue-thumb.jpg" alt="" width="640" height="360" loading="lazy"><span>Wet avenue</span></button>
   </div>
 </div></section>
 

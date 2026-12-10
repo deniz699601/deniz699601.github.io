@@ -82,6 +82,22 @@
     sweep.observe(box);
   });
 
+  /* ----- scene picker: swap both halves together, only once both have loaded ----- */
+  $$('.picks').forEach((bar) => {
+    const box = bar.parentElement.querySelector('.compare'), [before, after] = $$('img', box), btns = $$('button', bar);
+    let want = '';
+    btns.forEach((b) => b.addEventListener('click', () => {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      const k = want = b.dataset.shot;
+      btns.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      box.classList.add('swap');
+      const urls = ['default', 'v11'].map((v) => 'assets/cmp-' + k + '-' + v + '.jpg');
+      Promise.all(urls.map((u) => { const i = new Image(); i.src = u; return i.decode(); }))
+        .then(() => { if (want !== k) return; before.src = urls[0]; after.src = urls[1]; box.classList.remove('swap'); })
+        .catch(() => { if (want === k) box.classList.remove('swap'); });
+    }));
+  });
+
   /* ----- copy buttons + toast ----- */
   const toast = document.querySelector('.toast');
   const say = (msg) => { if (!toast) return; toast.textContent = msg; toast.classList.add('show'); clearTimeout(say.t); say.t = setTimeout(() => toast.classList.remove('show'), 2200); };
