@@ -160,3 +160,35 @@
   let beats = 0;
   const t = setInterval(() => { if (document.visibilityState === 'visible' && ++beats <= 30) send('h'); else if (beats > 30) clearInterval(t); }, 60000);
 })();
+
+(() => {
+  const film = document.querySelector('#drive'), toggle = document.querySelector('#motion');
+  if (film) {
+    const play = () => film.play().catch(() => { toggle.textContent = 'Play video'; });
+    film.addEventListener('play', () => toggle.textContent = 'Pause video');
+    film.addEventListener('pause', () => toggle.textContent = 'Play video');
+    toggle.onclick = () => film.paused ? play() : film.pause();
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+  }
+  const campaign = new URLSearchParams(location.search).get('campaign');
+  let tag = 'direct';
+  try {
+    if (campaign && /^[a-zA-Z0-9_-]{1,40}$/.test(campaign)) sessionStorage.setItem('source',campaign);
+    tag = sessionStorage.getItem('source') || tag;
+  } catch {}
+  const record = (action) => {
+    if (/^(www\.)?dnzfx\.com$/.test(location.hostname)) navigator.sendBeacon('https://key.dnzfx.com/interest',tag+'|'+action);
+  };
+  if (!campaign && location.pathname.match(/\/(index\.html)?$/)) record('visit');
+  const moods = document.querySelectorAll('[data-look]');
+  moods.forEach(btn => btn.onclick = () => {
+    document.getElementById('grade').style.filter = btn.dataset.look;
+    moods.forEach(b => b.setAttribute('aria-pressed',String(b===btn)));
+    record('ai');
+  });
+  document.querySelector('.compare')?.addEventListener('pointerdown',()=>record('compare'),{once:true});
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a');
+    if(a && location.pathname.endsWith('buy.html') && a.closest('.offer') && a.hostname.endsWith('patreon.com')) record('checkout');
+  });
+})();

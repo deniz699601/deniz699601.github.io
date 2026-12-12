@@ -5,8 +5,8 @@
 <title>Privacy · dnzFX</title>
 <meta name="theme-color" content="#050506">
 <script>document.documentElement.classList.add('js');if(!(window.CSS&&CSS.supports('animation-timeline: view()')))document.documentElement.classList.add('nosdt')</script>
-<link rel="stylesheet" href="site.css?v=23"><link rel="stylesheet" href="scenes.css?v=12">
-<script src="mode.js?v=1" defer></script><script src="site.js?v=5" defer></script>
+<link rel="stylesheet" href="site.css?v=24"><link rel="stylesheet" href="scenes.css?v=12">
+<script src="mode.js?v=1" defer></script><script src="site.js?v=12" defer></script>
 </head>
 <body>
 <div class="toast" role="status" aria-live="polite"></div>
@@ -25,16 +25,16 @@
 <ul>
 <li><b>Your license key</b> and the date it was issued.</li>
 <li><b>Your Discord user ID</b>, and your <b>Patreon user ID, tier and pledge status</b>, when you link your accounts in the dashboard or with <code>/link</code>. Signing in with Discord creates a member account using your Discord ID and the date you joined. If you request a manual purchase review, your purchase name or email goes to the private Discord review queue. We read only the identity and membership information you approve on Patreon's login page. We never see your Patreon password.</li>
-<li><b>An install ID</b>: a random code created by the app on your PC. It is not a hardware fingerprint and it contains no personal data. It is how the server knows one PC from another.</li>
+<li>An installation ID, product-specific hash of the CSP machine ID, fingerprint of installed scripts and license status. Raw hardware serial numbers are not sent. We keep trial records to enforce one trial per Discord account and PC.</li>
 <li><b>License check times</b>, the product (dnzFX or Optimizer), and counters such as how many times another PC tried to use your key.</li>
 <li><b>Technical logs</b> of the web server (for example your IP address and request time), kept only as long as needed to run and protect the service, and used to limit guessing of keys.</li>
 </ul>
 
 <h2>Website visits</h2>
-<p>We count how many people visit this site and which pages they read, so we know what is worth improving. That is all. No cookies, no ads, no tracking companies, and nothing is sold. The numbers stay on our own server in Germany and are deleted after 30 days. If you would rather not be counted, an ad blocker or privacy extension stops it.</p>
+<p>Visitor analytics are kept for 30 days. First-party campaign and referral links can set an attribution cookie for 30 days and a campaign label in session storage. We keep campaign events for up to 90 days. Account attribution, verified payment dates, pledge amounts, device hashes and rewards are stored to prevent duplicate rewards. Customer details are not shown to referrers. Preset titles and share codes are visible to signed-in users after approval. Remove your own submissions from the library.</p>
 <p>For the curious, each visit saves the page you opened, where you came from, your screen width and browser type, and the address your internet connection uses to reach us (which every website you visit receives). Our legal basis is legitimate interest (Art. 6(1)(f) GDPR) in running and improving the site.</p>
 <h2>What the apps send</h2>
-<p>When you activate a key, and about once a day while you are online, the app sends the key, the install ID and the product name to the license server over HTTPS. It receives an answer (valid, revoked, or used on another PC). The apps do <b>not</b> send gameplay data, screenshots, files, your name or your hardware details. The installer makes no network connections at all.</p>
+<p>V12 and Optimizer send your key, installation ID, machine hash, product and script fingerprint over HTTPS at activation and about once a minute while running. They receive a signed authorization or refusal. No gameplay footage or screenshots are uploaded.</p>
 
 <h2>Why we store it</h2>
 <p>To check and enforce licenses, to let you move your key to a new PC, to support you, to detect key sharing and leaks, and to protect our rights (see the <a href="terms.html">Terms of Service</a>). We do not sell your data and we do not use it for advertising.</p>
