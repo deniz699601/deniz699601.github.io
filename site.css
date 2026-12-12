@@ -428,3 +428,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; a
 .intro p{margin-block:17px}.intro small{font-size:13px}
 .controls{bottom:22px}
 }
+
+@media(max-width:1040px){
+  .nav .community .wide-name{display:none}
+}
+@media(min-width:761px) and (max-width:900px){
+  .nav a:not(.logo):not(.btn){padding-inline:9px;font-size:13px;gap:5px}
+}
+@media(max-width:760px){
+  .nav .logo{grid-area:1/1}
+  .nav .r a:not(.btn){grid-area:1/2;justify-self:center}
+}
+@media(max-width:350px){
+  .nav .l a:not(.logo) .ni,.nav .r a:not(.btn) .ni{display:none}
+}
