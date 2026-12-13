@@ -15,7 +15,15 @@ addEventListener('pagereveal',event=>{
   const from = window.navigation?.activation?.from?.url
   if (!location.pathname.endsWith('/products.html') && !(from && new URL(from).pathname.endsWith('/products.html'))) event.viewTransition.skipTransition()
 })
-</script></head>
+</script><style>
+.intro .browse-products .ni{width:17px;height:17px;flex:none;margin-right:8px}
+@media(max-width:620px){
+ .intro .cta{display:grid;grid-template-columns:auto auto;width:min(100%,360px);gap:8px}
+ .intro .cta .btn{padding-inline:8px;white-space:nowrap;font-size:14px}
+ .intro .browse-products{grid-column:1/-1}
+}
+</style>
+</head>
 <body>
 <div class="tones" aria-hidden="true"><i class="t-night"></i><i class="t-gold"></i></div>
 <div class="toast" role="status" aria-live="polite"></div>
@@ -31,7 +39,7 @@ addEventListener('pagereveal',event=>{
   <div class="wrap intro">
     <h1>dnzFX V12</h1>
     <p>Shape the light in Assetto Corsa. Match a reference photo, tune the glow of headlights and save your own look while you drive.</p>
-    <div class="cta"><a class="btn primary b-buy" href="https://key.dnzfx.com/key?trial=1">Try free for 24 hours</a><a class="btn" href="buy.html">Get V12</a></div>
+    <div class="cta"><a class="btn primary b-buy" href="https://key.dnzfx.com/key?trial=1">Try free for 24 hours</a><a class="btn" href="buy.html">Get V12</a><a class="btn browse-products" href="products.html"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>View All Products</a></div>
     <small>No card required. The clock starts in game.</small>
   </div>
   <div class="wrap controls"><a href="#match">Explore AI Match ↓</a><button type="button" class="btn" id="motion">Play video</button></div>
