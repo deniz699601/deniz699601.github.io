@@ -41,3 +41,21 @@ body:has(.launch) section:has(.opt-media){overflow-x:clip}
   .lineup .product:nth-child(2){animation-delay:.16s}
   .lineup .product:nth-child(3){animation-delay:.23s}
 }
+
+.product-art{position:relative;display:block;overflow:hidden;isolation:isolate;pointer-events:none}
+.product-art::before,.product-art::after,.product-art i{content:"";position:absolute;inset:0}
+.product-art.swap{background:#d6fbf3}
+.product-art.swap::before{background:url(assets/gal-17-s.jpg) 38% 50%/cover;right:43%;clip-path:polygon(0 0,100% 0,74% 100%,0 100%)}
+.product-art.swap::after{background:url(assets/gal-19-s.jpg) 58% 50%/cover;left:43%;clip-path:polygon(27% 0,100% 0,100% 100%,1% 100%)}
+.product-art i{z-index:1}
+.product-art.swap i{background:url(assets/swap-mark.svg) center 46%/clamp(48px,16%,72px) auto no-repeat}
+.product-art.fps{background:linear-gradient(#0b1c2244,#08131b88),url(assets/gal-12-s.jpg) center/cover}
+.product-art.fps i{background:url(assets/fps-panel.svg) center 44%/min(82%,340px) auto no-repeat}
+
+.lineup .product-art{position:absolute;inset:0 0 auto;height:56%;z-index:-2}
+.lineup .product{background:#09090b;min-height:max(510px,clamp(440px,59vh,660px))}
+.lineup .product:has(.product-art)::after{background:linear-gradient(transparent 35%,#09090b 56%)}
+@media(min-width:901px) and (max-width:1080px){.lineup .product{min-height:545px}}
+@media(max-width:900px){.lineup .product{min-height:465px}.lineup .product-art{height:250px}.lineup .product:has(.product-art)::after{background:linear-gradient(transparent 164px,#09090b 250px)}}
+@media(prefers-reduced-motion:no-preference){.lineup .product-art{transition:transform .8s var(--ease)}.lineup .product:hover .product-art{transform:scale(1.045)}}
+@media(max-width:370px){.lineup h2{font-size:32px}}

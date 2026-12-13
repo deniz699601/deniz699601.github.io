@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 110">
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#59ffd2" stop-opacity=".48"/><stop offset="1" stop-color="#59ffd2" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="328" height="108" rx="17" fill="#071213" fill-opacity=".89" stroke="#dbfff7" stroke-opacity=".44"/>
+<g fill="none" stroke="#506768" stroke-width="1"><path d="M118 24H310M118 45H310M118 66H310M118 87H310M146 18V89M183 18V89M220 18V89M257 18V89M294 18V89" opacity=".58"/></g>
+<text x="20" y="46" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#f3fffb" letter-spacing="1">FPS</text>
+<g stroke-width="3" stroke-linecap="round" stroke="#bceadf"><path d="M23 63H90M23 80H90"/><g fill="#071213" stroke="#77ffda"><circle cx="68" cy="63" r="5"/><circle cx="40" cy="80" r="5"/></g></g>
+<path d="M118 74L128 64 136 78 145 60 154 66 164 51 174 61 184 58 193 39 202 49 214 36 228 40 239 28 251 33 263 28 275 30 286 26 296 29 307 25V94H118Z" fill="url(#area)"/>
+<path d="M118 74L128 64 136 78 145 60 154 66 164 51 174 61 184 58 193 39 202 49 214 36 228 40 239 28 251 33 263 28 275 30 286 26 296 29 307 25" stroke="#77ffda" stroke-width="3" stroke-linejoin="round" fill="none"/><circle cx="307" cy="25" r="4" fill="#caffee"/></svg>
