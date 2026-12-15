@@ -192,3 +192,16 @@
     if(a && location.pathname.endsWith('buy.html') && a.closest('.offer') && a.hostname.endsWith('patreon.com')) record('checkout');
   });
 })();
+
+// key.dnzfx.com is another origin, where page transitions cannot run: fade out, then go.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="https://key.dnzfx.com/"]');
+  if (!a || !/^\/(presets|key)$/.test(a.pathname)) return;            // never downloads
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (a.target && a.target !== '_self')) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  e.preventDefault();
+  document.body.style.transition = 'opacity .22s ease';
+  document.body.style.opacity = '0';
+  setTimeout(function () { location.assign(a.href); }, 220);
+});
+window.addEventListener('pageshow', function () { document.body.style.opacity = ''; });
