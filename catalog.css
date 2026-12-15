@@ -61,4 +61,4 @@ body:has(.launch) section:has(.opt-media){overflow-x:clip}
 @media(max-width:370px){.lineup h2{font-size:32px}}
 
 @media(min-width:901px){.catalog .lineup{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.lineup .carplay{background:#131a37 url(assets/carplay.svg) center 30%/contain no-repeat}
+.lineup .carplay{background:#06080b url(assets/carplay.png) 44% 68%/cover no-repeat}
