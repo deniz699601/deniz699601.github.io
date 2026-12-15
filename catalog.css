@@ -59,3 +59,6 @@ body:has(.launch) section:has(.opt-media){overflow-x:clip}
 @media(max-width:900px){.lineup .product{min-height:465px}.lineup .product-art{height:250px}.lineup .product:has(.product-art)::after{background:linear-gradient(transparent 164px,#09090b 250px)}}
 @media(prefers-reduced-motion:no-preference){.lineup .product-art{transition:transform .8s var(--ease)}.lineup .product:hover .product-art{transform:scale(1.045)}}
 @media(max-width:370px){.lineup h2{font-size:32px}}
+
+@media(min-width:901px){.catalog .lineup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lineup .carplay{background:#131a37 url(assets/carplay.svg) center 30%/contain no-repeat}
