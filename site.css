@@ -442,3 +442,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; a
 @media(max-width:350px){
   .nav .l a:not(.logo) .ni,.nav .r a:not(.btn) .ni{display:none}
 }
+
+/* hero: trial tutorial */
+.intro a.tutorial{display:flex;width:max-content;max-width:100%;align-items:center;gap:12px;margin-top:18px;padding:8px 20px 8px 8px;border-radius:99px;border:1px solid #ffffff2e;background:#0b0d0fb3;color:#fff;text-decoration:none;transition:border-color .25s,background .25s,transform .25s}
+.intro a.tutorial:hover{text-decoration:none;border-color:#ff3b3b;background:#171012e6;transform:translateY(-2px)}
+.intro a.tutorial i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#e62020}
+.intro a.tutorial i svg{margin-left:2px}
+.intro a.tutorial b{display:block;font-size:14px;font-weight:600;line-height:1.3}
+.intro a.tutorial em{display:block;font-style:normal;font-size:12px;color:#b9c3c6}
+@media (prefers-reduced-motion:reduce){.intro a.tutorial:hover{transform:none}}
