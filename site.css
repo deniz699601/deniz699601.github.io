@@ -453,7 +453,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; a
 @media (prefers-reduced-motion:reduce){.intro a.tutorial:hover{transform:none}}
 
 /* Christmas Bundle */
-.xmas{position:relative;isolation:isolate;color:#fff;background:#07090f url(assets/bundle-xmas.jpg) 70% 50%/cover no-repeat;min-height:92vh;display:grid;align-content:end;padding-block:130px 56px}
+.xmas{position:relative;isolation:isolate;color:#fff;background:#07090f url(assets/bundle-xmas.jpg) 70% 50%/cover no-repeat;min-height:100vh;min-height:100svh;display:grid;align-content:end;padding-block:130px 56px}
 .xmas::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,7,14,.92),rgba(5,7,14,.6) 45%,transparent 78%),linear-gradient(0deg,#05070ee6,transparent 55%)}
 .xmas-kicker{margin:0 0 10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:#ffd27a}
 .xmas h1,.xmas h2{margin:0;font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:1.02;color:#fff}
